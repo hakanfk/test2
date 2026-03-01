@@ -1,0 +1,8 @@
+orjson 
+aiosonic
+requests 
+datetime
+seaborn 
+pandas 
+python-binance
+python-dotenv
